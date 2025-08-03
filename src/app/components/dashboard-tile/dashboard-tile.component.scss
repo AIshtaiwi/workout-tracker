@@ -1,0 +1,40 @@
+.tile {
+  background-color: white;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  border: 1px solid #e0e0e0;
+}
+
+.tile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h3 {
+    margin: 0;
+    color: #1e88e5; // blue
+  }
+
+  .tabs {
+    button {
+      margin-left: 0.5rem;
+      background-color: #f0f0f0;
+      border: none;
+      padding: 0.3rem 0.7rem;
+      border-radius: 5px;
+      cursor: pointer;
+
+      &.active {
+        background-color: #4caf50; // green
+        color: white;
+      }
+    }
+  }
+}
+
+.tile-content {
+  margin-top: 1rem;
+  color: #333;
+}

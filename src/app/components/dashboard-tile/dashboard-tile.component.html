@@ -1,0 +1,18 @@
+<div class="tile">
+  <div class="tile-header">
+    <h3>{{ title }}</h3>
+    <div class="tabs">
+      <button
+        *ngFor="let section of sections"
+        (click)="selectSection(section)"
+        [class.active]="section === selectedSection"
+      >
+        {{ section }}
+      </button>
+    </div>
+  </div>
+
+  <div class="tile-content">
+    <p>{{ contents[selectedSection] }}</p>
+  </div>
+</div>

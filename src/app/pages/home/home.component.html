@@ -1,0 +1,8 @@
+<div class="dashboard-center">
+  <app-dashboard-tile
+    *ngFor="let tile of tileData"
+    [title]="tile.title"
+    [sections]="tile.sections"
+    [contents]="tile.contents"
+  ></app-dashboard-tile>
+</div>
